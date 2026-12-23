@@ -1,3 +1,5 @@
+<img width="1912" height="956" alt="Screenshot 2026-12-23 235858" src="https://github.com/user-attachments/assets/80c4b8d4-8358-4762-aea9-821f67d87e13" />
+
 # Workforce Knowledge Assistant
 
 An HR assistant that answers from policy documents (RAG) and looks up leave balances with LLM tool calling. All data is synthetic.
