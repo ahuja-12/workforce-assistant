@@ -1,0 +1,7 @@
+{
+  "E001": { "name": "Asha Verma",  "annual": 11.5, "sick": 7,  "floating": 1 },
+  "E002": { "name": "Rahul Nair",  "annual": 4,    "sick": 10, "floating": 2 },
+  "E003": { "name": "Meera Iyer",  "annual": 16,   "sick": 2,  "floating": 0 },
+  "E004": { "name": "Imran Khan",  "annual": 0,    "sick": 5,  "floating": 1 },
+  "E005": { "name": "Neha Sharma", "annual": 7.5,  "sick": 9,  "floating": 2 }
+}

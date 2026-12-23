@@ -1,0 +1,21 @@
+/* Looks like a policy binder: answers are pages, cited passages get a highlighter edge. */
+:root { color-scheme: light dark; --bg: light-dark(#eef1f4, #15202b); --page: light-dark(#fff, #1f2d3b); --ink: light-dark(#1b2a3a, #e6edf3); --accent: #1f6f78; --mark: #e3b505; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.55 "Segoe UI", system-ui, sans-serif; }
+main { max-width: 46rem; margin: auto; height: 100dvh; display: flex; flex-direction: column; padding: 1rem; }
+header { display: flex; justify-content: space-between; flex-wrap: wrap; gap: .5rem; align-items: center; border-bottom: 3px solid var(--accent); }
+h1 { font: 600 1.3rem Georgia, serif; }
+section { flex: 1; overflow-y: auto; padding: 1rem 0; }
+article { padding: .1rem 1rem; margin-bottom: .8rem; background: var(--page); border-radius: 4px; white-space: pre-wrap; }
+.user { margin-left: 20%; background: var(--accent); color: #fff; }
+.error { border: 1px solid #c0392b; }
+details { white-space: normal; padding-bottom: .7rem; font-size: .9rem; }
+blockquote { margin: .5rem 0; padding-left: .7rem; border-left: 3px solid #8899aa; }
+blockquote.cited { border-color: var(--mark); }
+blockquote small, blockquote span { display: block; }
+.empty button { display: block; margin-bottom: .5rem; background: var(--page); color: var(--ink); }
+form { display: flex; gap: .5rem; }
+input { flex: 1; min-width: 0; }
+input, button, select { font: inherit; padding: .5rem .8rem; border: 1px solid #8899aa; border-radius: 4px; }
+button { cursor: pointer; background: var(--accent); color: #fff; }
+button:disabled { opacity: .5; cursor: default; }

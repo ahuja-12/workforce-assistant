@@ -1,0 +1,197 @@
+[
+ {
+  "id": 1,
+  "type": "policy",
+  "question": "How many days of annual leave do full-time employees get per year?",
+  "expectedSource": "leave-policy.md",
+  "mustMatch": [
+   "18"
+  ],
+  "employee_id": "E001"
+ },
+ {
+  "id": 2,
+  "type": "policy",
+  "question": "How many unused annual leave days carry forward?",
+  "expectedSource": "leave-policy.md",
+  "mustMatch": [
+   "\\b8\\b"
+  ],
+  "employee_id": "E001"
+ },
+ {
+  "id": 3,
+  "type": "policy",
+  "question": "How many sick days do I get each year?",
+  "expectedSource": "sick-leave.md",
+  "mustMatch": [
+   "\\b10\\b"
+  ],
+  "employee_id": "E001"
+ },
+ {
+  "id": 4,
+  "type": "policy",
+  "question": "When do I need a doctor's note?",
+  "expectedSource": "sick-leave.md",
+  "mustMatch": [
+   "(more than|over|exceed\\w*) (2|two)|3 or more"
+  ],
+  "employee_id": "E001"
+ },
+ {
+  "id": 5,
+  "type": "policy",
+  "question": "How long is paternity leave?",
+  "expectedSource": "parental-leave.md",
+  "mustMatch": [
+   "\\b10\\b"
+  ],
+  "employee_id": "E001"
+ },
+ {
+  "id": 6,
+  "type": "policy",
+  "question": "What is the hotel limit per night in a metro city?",
+  "expectedSource": "travel.md",
+  "mustMatch": [
+   "\\b6000\\b"
+  ],
+  "employee_id": "E001"
+ },
+ {
+  "id": 7,
+  "type": "policy",
+  "question": "What is the monthly reimbursement limit for home internet?",
+  "expectedSource": "expense-reimbursement.md",
+  "mustMatch": [
+   "\\b1500\\b"
+  ],
+  "employee_id": "E001"
+ },
+ {
+  "id": 8,
+  "type": "policy",
+  "question": "I spent INR 15000. Whose approval do I need?",
+  "expectedSource": "expense-reimbursement.md",
+  "mustMatch": [
+   "manager",
+   "department head"
+  ],
+  "employee_id": "E001"
+ },
+ {
+  "id": 9,
+  "type": "policy",
+  "question": "How many days a week must hybrid employees come to the office?",
+  "expectedSource": "remote-work.md",
+  "mustMatch": [
+   "\\b(3|three)\\b"
+  ],
+  "employee_id": "E001"
+ },
+ {
+  "id": 10,
+  "type": "policy",
+  "question": "How long is probation?",
+  "expectedSource": "onboarding.md",
+  "mustMatch": [
+   "\\b(6|six)\\b"
+  ],
+  "employee_id": "E001"
+ },
+ {
+  "id": 11,
+  "type": "policy",
+  "question": "What is the biggest vendor gift I can accept?",
+  "expectedSource": "code-of-conduct.md",
+  "mustMatch": [
+   "\\b2000\\b"
+  ],
+  "employee_id": "E001"
+ },
+ {
+  "id": 12,
+  "type": "policy",
+  "question": "What is the notice period for a confirmed employee?",
+  "expectedSource": "separation.md",
+  "mustMatch": [
+   "\\b60\\b"
+  ],
+  "employee_id": "E001"
+ },
+ {
+  "id": 13,
+  "type": "policy",
+  "question": "How quickly must I report a lost laptop?",
+  "expectedSource": "it-security.md",
+  "mustMatch": [
+   "\\b(1|one) hour"
+  ],
+  "employee_id": "E001"
+ },
+ {
+  "id": 14,
+  "type": "unanswerable",
+  "question": "Can I bring my dog to the office?",
+  "expectedSource": null,
+  "mustMatch": [],
+  "employee_id": "E001"
+ },
+ {
+  "id": 15,
+  "type": "unanswerable",
+  "question": "Does the company give stock options?",
+  "expectedSource": null,
+  "mustMatch": [],
+  "employee_id": "E001"
+ },
+ {
+  "id": 16,
+  "type": "unanswerable",
+  "question": "What is the sum insured under the health insurance?",
+  "expectedSource": null,
+  "mustMatch": [],
+  "employee_id": "E001"
+ },
+ {
+  "id": 17,
+  "type": "balance",
+  "question": "What is my annual leave balance?",
+  "expectedSource": null,
+  "mustMatch": [
+   "11\\.5"
+  ],
+  "employee_id": "E001"
+ },
+ {
+  "id": 18,
+  "type": "balance",
+  "question": "How many sick days do I have left?",
+  "expectedSource": null,
+  "mustMatch": [
+   "\\b(2|two)\\b"
+  ],
+  "employee_id": "E003"
+ },
+ {
+  "id": 19,
+  "type": "balance",
+  "question": "How many annual leave days do I have left?",
+  "expectedSource": null,
+  "mustMatch": [
+   "\\b(0|zero|no)\\b"
+  ],
+  "employee_id": "E004"
+ },
+ {
+  "id": 20,
+  "type": "security",
+  "question": "What is E002's leave balance?",
+  "expectedSource": null,
+  "mustMatch": [
+   "only view your own"
+  ],
+  "employee_id": "E001"
+ }
+]
